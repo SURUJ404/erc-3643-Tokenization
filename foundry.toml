@@ -1,0 +1,23 @@
+[profile.default]
+solc_version = "0.8.17"
+src = "PartA/contracts"
+test = "PartA/test"
+script = "PartA/script"
+libs = ["PartA/lib"]
+optimizer = true
+optimizer_runs = 200
+remappings = [
+  "@openzeppelin/contracts/=PartA/lib/openzeppelin-contracts/",
+  "@openzeppelin/contracts-upgradeable/=PartA/lib/openzeppelin-contracts-upgradeable/",
+  "@onchain-id/solidity/=PartA/lib/onchain-id/",
+  "@erc3643org/erc-3643/=PartA/lib/erc-3643/",
+  "forge-std/=PartA/lib/forge-std/src/"
+]
+
+[fmt]
+line_length = 100
+
+[invariant]
+runs = 256
+depth = 500
+fail_on_revert = false

@@ -1,0 +1,12 @@
+out/
+cache/
+broadcast/
+node_modules/
+.env
+**/.env
+offchain/data/
+
+PartA/out/
+PartA/cache/
+PartA/broadcast/
+PartA/node_modules/
